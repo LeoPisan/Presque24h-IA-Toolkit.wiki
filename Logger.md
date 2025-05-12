@@ -34,7 +34,7 @@ Logger.Log(NiveauxLog.Info, $"--- DÉBUT DU TOUR {tourActuel} ---");
 public static NiveauxLog NiveauLog { get; set; }
 ```
 
-Définis le niveau logs à prendre en considération parmi les valeurs suivantes :
+Définis le niveau des logs à prendre en considération parmi les valeurs suivantes :
 
 * `Info` : Information basique permettant de connaître l'état du programme (ex : prise d'une décision, lecture d'une info...).
 * `Action` : Action entreprise par l'IA ou le toolkit (ex : envoi ou réception d'un message).
