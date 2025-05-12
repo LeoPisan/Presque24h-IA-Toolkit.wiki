@@ -2,7 +2,7 @@ Bienvenue dans la documentation de ce toolkit !
 
 Si vous êtes ici c'est probablement que vous connaissez les Presque 24h de l'IUT de Dijon, on ne s'étalera donc pas en explications (désolé pour ceux qui ne connaissent pas : en gros c'est un hackaton étudiant).
 
-## À quoi ça sert ?
+## À quoi il sert ce toolkit ?
 
 Le toolkit propose des outils pour faciliter le travail lors de l'épreuve d'IA. À l'heure actuelle les éléments proposés sont les suivants :
 
