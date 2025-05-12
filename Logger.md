@@ -42,3 +42,13 @@ Définis le niveau des logs à prendre en considération parmi les valeurs suiva
 * `None` : Aucun message ne doit être loggé.
 
 La valeur par défaut est `Action`.
+
+# Configuration du logger
+
+## Sortie des logs dans la console
+
+```cs
+public static bool LogConsole { get; set; }
+```
+
+Permet de définir si les logs doivent s'afficher dans la console ou non. Par défaut la valeur est à `true`.
