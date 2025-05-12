@@ -52,3 +52,17 @@ public static bool LogConsole { get; set; }
 ```
 
 Permet de définir si les logs doivent s'afficher dans la console ou non. Par défaut la valeur est à `true`.
+
+## Sortie des logs dans un fichier
+
+```cs
+public static void ActiveLogFichier(string chemin)
+```
+
+Permet d'activer l'écriture des logs dans un fichier placé dans le chemin indiqué en paramètre.
+
+```cs
+public static void DesactiveLogFichier()
+```
+
+Permet de désactiver l'écriture des logs dans un fichier
