@@ -1,6 +1,8 @@
 Ici nous entreront dans le détail de l'usage du Logger fournit dans le toolkit.
 
-# Actions disponibles
+# Actions principales
+
+Les éléments principaux du logger que vous aurez besoin de comprendre pour l'utiliser.
 
 ## Fonction Log
 
@@ -39,3 +41,4 @@ Définis le niveau logs à prendre en considération parmi les valeurs suivantes
 * `Erreur` : Quelque chose qui n'aurait pas dû arriver s'est produit.
 * `None` : Aucun message ne doit être loggé.
 
+La valeur par défaut est `Action`.
