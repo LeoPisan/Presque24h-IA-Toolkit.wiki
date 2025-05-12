@@ -1,0 +1,41 @@
+Ici nous entreront dans le détail de l'usage du Logger fournit dans le toolkit.
+
+# Actions disponibles
+
+## Fonction Log
+
+```cs
+public static void Log(NiveauxLog niveauMessage, string message)
+```
+
+Permet de logger un message.
+
+### Paramètres
+
+`niveauMessage` : Enumération indiquant le niveau d'importance du message parmi les valeurs suivantes :
+
+* `Info` : Information basique permettant de connaître l'état du programme (ex : prise d'une décision, lecture d'une info...).
+* `Action` : Action entreprise par l'IA ou le toolkit (ex : envoi ou réception d'un message).
+* `Erreur` : Quelque chose qui n'aurait pas dû arriver s'est produit.
+
+Attention : il existe également une valeur `None` dans cette énumération, NE L'UTILISEZ PAS DANS UN LOG !!!
+
+### Exemple d'usage
+
+```cs
+Logger.Log(NiveauxLog.Info, $"--- DÉBUT DU TOUR {tourActuel} ---");
+```
+
+## Paramétrage du niveau de log
+
+```cs
+public static NiveauxLog NiveauLog { get; set; }
+```
+
+Définis le niveau logs à prendre en considération parmi les valeurs suivantes :
+
+* `Info` : Information basique permettant de connaître l'état du programme (ex : prise d'une décision, lecture d'une info...).
+* `Action` : Action entreprise par l'IA ou le toolkit (ex : envoi ou réception d'un message).
+* `Erreur` : Quelque chose qui n'aurait pas dû arriver s'est produit.
+* `None` : Aucun message ne doit être loggé.
+
