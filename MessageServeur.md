@@ -27,4 +27,4 @@ Fournit la liste des arguments contenus dans le message.
 
 ### Ajout d'arguments retiré
 
-Contrairement à la classe message, celle-ci ne doit pas pouvoir être modifiée, aussi il n'est plus possible d'utiliser les méthodes [décrites ici](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message#ajouter-des-arguments)
+Contrairement à la classe message, celle-ci ne doit pas pouvoir être modifiée, aussi il n'est plus possible d'utiliser les méthodes [décrites ici](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message#ajouter-des-arguments).
