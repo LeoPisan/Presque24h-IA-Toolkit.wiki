@@ -13,3 +13,11 @@ Le toolkit propose des outils pour faciliter le travail lors de l'épreuve d'IA.
 Le tout peut être configuré pour répondre aux variations d'une année sur l'autre (une configuration par défaut est fournie).
 
 D'autres pages documenteront en détail les fonctionnalités disponibles et leur utilisation.
+
+## Où commencer ?
+
+La classe [IntelligenceArtificielle](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/IntelligenceArtificielle) est la pierre angulaire pour utiliser le toolkit à son plein potentiel, c'est donc le premier élément avec lequel se familiariser.
+
+[Message](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message) et [ReponseServeur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/ReponseServeur) sont également des éléments importants de communication avec le serveur dont il vaut mieux avoir une compréhension minimale.
+
+Le [Logger](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Logger) est un outil qui vous sera très utile pour debugger votre IA !
