@@ -21,7 +21,11 @@ L'implémentation de cette fonction est à la charge de l'utilisateur du toolkit
 
 ## Fonctions utiles
 
-### Démarrage d'une partie
+### Lancer une partie
+
+Pour démarrer une partie la classe dispose d'une fonction `Jouer()` que vous pouvez appeler de l'extérieur.
+
+### Protocole de début de partie
 
 La classe propose une implémentation par défaut du protocole de démarrage de partie (envoi d'un seul message "INSCRIPTION"), cependant si vous devez effectuer des opérations différentes vous pouvez surcharger la fonction suivante :
 
