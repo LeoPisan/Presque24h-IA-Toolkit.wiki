@@ -1,4 +1,4 @@
-Permet d'échanger des messages avec le serveur sans se préoccuper de l'instance de la connexion. Tous les messages reçus et envoyés le sont via l'URI et le port de connexion inscrit dans la configuration.
+Permet d'échanger des messages avec le serveur sans se préoccuper de l'instance de la [connexion](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Connexion). Tous les messages reçus et envoyés le sont via l'URI et le port de connexion inscrit dans la configuration.
 
 ## Usage
 
