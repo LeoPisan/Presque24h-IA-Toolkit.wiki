@@ -1,3 +1,5 @@
+# ATTENTION tout ce qui suit n'est valide que pour la v1.x.x du toolkit et ne l'est plus à partir de la v2.0.0
+
 Bienvenue dans la documentation de ce toolkit !
 
 Si vous êtes ici c'est probablement que vous connaissez les Presque 24h de l'IUT de Dijon, on ne s'étalera donc pas en explications (désolé pour ceux qui ne connaissent pas : en gros c'est un hackathon étudiant).
