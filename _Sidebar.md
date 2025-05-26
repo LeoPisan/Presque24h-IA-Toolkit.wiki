@@ -10,6 +10,7 @@
 - Formats de messages
    * [Message](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message)
    * [ReponseServeur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/ReponseServeur)
+- [Groom](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Groom)
 - [Configuration](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/ConfigCommunication)
 
 ### Outils de développement
