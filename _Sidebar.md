@@ -2,6 +2,8 @@
 
 [Home](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki)
 
+Interface de Communication
+
 - [StaticConnexion](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/StaticConnexion)
 - [Connexion](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Connexion)
 
