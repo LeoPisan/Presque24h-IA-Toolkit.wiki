@@ -1,6 +1,7 @@
 # Pages de la V2
 
 - [Home](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki)
+- [StaticConnexion](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/StaticConnexion)
 - [Connexion](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Connexion)
 
 # Pages de la V1
