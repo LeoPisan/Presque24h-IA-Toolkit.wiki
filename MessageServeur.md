@@ -23,8 +23,8 @@ public string[] Arguments { get; }
 ```
 Fournit la liste des arguments contenus dans le message.
 
-## Autres différences avec [Message](./Message)
+## Autres différences avec [Message](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message-(legacy))
 
 ### Ajout d'arguments retiré
 
-Contrairement à la classe message, celle-ci ne doit pas pouvoir être modifiée, aussi il n'est plus possible d'utiliser les méthodes [décrites ici](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message#ajouter-des-arguments).
+Contrairement à la classe message, celle-ci ne doit pas pouvoir être modifiée, aussi il n'est plus possible d'utiliser les méthodes [décrites ici](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message-(legacy)#ajouter-des-arguments).
