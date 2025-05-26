@@ -1,4 +1,4 @@
-Cette classe associe un [message](./Message) envoyé par une [intelligence artificielle](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/IntelligenceArtificielle) et le [message serveur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/MessageServeur) envoyé en réponse. Elle hérite de [MessageServeur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/MessageServeur).
+Cette classe associe un [message](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message-(legacy)) envoyé par une [intelligence artificielle](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/IntelligenceArtificielle) et le [message serveur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/MessageServeur) envoyé en réponse. Elle hérite de [MessageServeur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/MessageServeur).
 
 ## Propriétés
 
