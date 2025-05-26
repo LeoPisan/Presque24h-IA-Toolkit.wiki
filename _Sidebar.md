@@ -6,6 +6,7 @@
 
 - [StaticConnexion](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/StaticConnexion)
 - [Connexion](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Connexion)
+- [ConfigCommunication](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/ConfigCommunication)
 
 ### Outils de développement
 
