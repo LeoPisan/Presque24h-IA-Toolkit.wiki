@@ -1,4 +1,4 @@
-Message reçu depuis le serveur, hérite de [Message](./Message) et en reprend la structure, se baser sur sa page pour les informations complètes.
+Message reçu depuis le serveur, hérite de [Message](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message-(legacy)) et en reprend la structure, se baser sur sa page pour les informations complètes.
 
 ## Propriétés ajoutées 
 
