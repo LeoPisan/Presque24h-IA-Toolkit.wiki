@@ -1,3 +1,7 @@
+# Pages de la V2
+
+- [Home](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki)
+
 # Pages de la V1
 
 - [Home](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Home-v1)
