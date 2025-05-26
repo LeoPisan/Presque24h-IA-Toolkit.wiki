@@ -16,6 +16,7 @@ Permet de logger un message.
 
 `niveauMessage` : Enumération indiquant le niveau d'importance du message parmi les valeurs suivantes :
 
+* `InfoToolkit` : Informations générales concernant le toolkit. L'usage de cette valeur est réservée aux appels de logger depuis l'intérieur du toolkit.
 * `Info` : Information basique permettant de connaître l'état du programme (ex : prise d'une décision, lecture d'une info...).
 * `Action` : Action entreprise par l'IA ou le toolkit (ex : envoi ou réception d'un message).
 * `Erreur` : Quelque chose qui n'aurait pas dû arriver s'est produit.
@@ -36,6 +37,7 @@ public static NiveauxLog NiveauLog { get; set; }
 
 Définis le niveau des logs à prendre en considération parmi les valeurs suivantes :
 
+* `InfoToolkit` : Informations générales concernant le toolkit.
 * `Info` : Information basique permettant de connaître l'état du programme (ex : prise d'une décision, lecture d'une info...).
 * `Action` : Action entreprise par l'IA ou le toolkit (ex : envoi ou réception d'un message).
 * `Erreur` : Quelque chose qui n'aurait pas dû arriver s'est produit.
