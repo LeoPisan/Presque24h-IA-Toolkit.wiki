@@ -23,3 +23,11 @@ La classe [IntelligenceArtificielle](https://github.com/LeoPisan/Presque24h-IA-T
 [Message](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message) et [ReponseServeur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/ReponseServeur) sont également des éléments importants de communication avec le serveur dont il vaut mieux avoir une compréhension minimale.
 
 Le [Logger](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Logger) est un outil qui vous sera très utile pour debugger votre IA !
+
+## Sommaire
+
+- [IntelligenceArtificielle](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/IntelligenceArtificielle)
+- [Logger](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Logger)
+- [Message](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/Message)
+- [MessageServeur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/MessageServeur)
+- [ReponseServeur](https://github.com/LeoPisan/Presque24h-IA-Toolkit/wiki/ReponseServeur)
