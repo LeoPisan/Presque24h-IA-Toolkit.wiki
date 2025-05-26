@@ -1,4 +1,4 @@
-# ATTENTION tout ce qui suit n'est valide que pour la v1.x.x du toolkit et ne l'est plus à partir de la v2.0.0
+**ATTENTION tout ce qui suit n'est valide que pour la v1.x.x du toolkit et ne l'est plus à partir de la v2.0.0**
 
 Bienvenue dans la documentation de ce toolkit !
 
